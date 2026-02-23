@@ -7,7 +7,7 @@ import "./App.css";
 import RecordButton from "./helper/RecordButton";
 import LoadingScreen from "./helper/LoadingScreen";
 
-// const { logToCloud } = require('./helper/logging/cloudLogger');
+// const { writeLogEntry } = require('./helper/logging/cloudLogger');
 
 /**
  * Enum for common colors.
